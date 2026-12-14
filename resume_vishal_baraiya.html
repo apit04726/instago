@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishal D. Baraiya - Digital Marketing & Website Management Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Elegant Dusty Rose / Blush Taupe aesthetic */
+      --banner-bg: #c5a4a4;
+      --banner-text: #261f22;
+      --page-bg: #ffffff;
+      --text-dark: #1a1a22;
+      --text-body: #33333e;
+      --text-sub: #555562;
+      --line-color: #e4e4ed;
+      --box-bg: #fbf5f5;
+      --box-border: #ecdede;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #18181e;
+      color: var(--text-dark);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 15px 50px;
+      line-height: 1.55;
+    }
+
+    /* TOP ACTION CONTROLLER */
+    .action-bar {
+      width: 210mm;
+      max-width: 100%;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #2a2a34;
+      padding: 12px 24px;
+      border-radius: 12px;
+      border: 1px solid #3e3e4c;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      color: #f1f1f5;
+    }
+
+    .action-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .badge-tag {
+      background: #c5a4a4;
+      color: #261f22;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .badge-pages {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .btn-print {
+      background: #c5a4a4;
+      color: #261f22;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 14px rgba(197, 164, 164, 0.4);
+    }
+
+    .btn-print:hover {
+      background: #d6b8b8;
+      transform: translateY(-1px);
+    }
+
+    /* MULTI-PAGE CONTAINER */
+    .resume-pages-container {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    /* A4 PAGE SHEET: STRICT CALIBRATED HEIGHT */
+    .page-sheet {
+      width: 210mm;
+      min-height: 297mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: var(--page-bg);
+      border-radius: 18px;
+      padding: 28px 40px 22px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* 1. TOP HEADER BOX */
+    .header-box {
+      background: var(--banner-bg);
+      border-radius: 8px;
+      padding: 18px 24px 15px;
+      text-align: center;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .full-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 33px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: var(--banner-text);
+      text-transform: uppercase;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .job-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      color: #38272b;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .summary-p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #2b2225;
+      max-width: 99%;
+      margin: 0 auto;
+      text-align: justify;
+      text-align-last: center;
+      font-weight: 450;
+    }
+
+    /* 2. CONTACT DETAILS BAR */
+    .contact-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 10px 0 10px;
+      font-size: 13.5px;
+      color: var(--text-dark);
+      font-weight: 600;
+      border-bottom: 1px solid var(--line-color);
+      margin-bottom: 6px;
+    }
+
+    .contact-bar a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-bar .sep {
+      color: #aaa;
+      font-weight: 300;
+    }
+
+    /* 3. SECTION BANNER HEADINGS */
+    .section-banner {
+      background: var(--banner-bg);
+      color: var(--banner-text);
+      font-family: 'Outfit', sans-serif;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 5px 15px;
+      border-radius: 4px;
+      margin-top: 13px;
+      margin-bottom: 11px;
+    }
+
+    /* SKILLS STYLING WITH CLEAR VERTICAL GAPS */
+    .skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .skill-block {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .skill-category-title {
+      font-size: 14.8px;
+      font-weight: 700;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .skill-category-title::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--banner-text);
+      display: inline-block;
+    }
+
+    .bullet-list {
+      list-style-type: disc;
+      padding-left: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .bullet-list li {
+      font-size: 13.4px;
+      color: var(--text-body);
+      line-height: 1.55;
+    }
+
+    .bullet-list li strong {
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+
+    /* KEY MARKETING & PRODUCT PROJECTS (ON PAGE 1) */
+    .projects-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 11px;
+    }
+
+    .project-card {
+      background: var(--box-bg);
+      border: 1px solid var(--box-border);
+      border-radius: 6px;
+      padding: 10px 14px;
+    }
+
+    .project-title {
+      font-size: 13.8px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 5px;
+    }
+
+    .project-desc {
+      font-size: 13.6px;
+      color: var(--text-body);
+      line-height: 1.5;
+    }
+
+    /* PAGE FOOTER INDICATOR */
+    .page-footer-indicator {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      color: #8c8c99;
+      font-weight: 600;
+      padding-top: 8px;
+      border-top: 1px solid var(--line-color);
+      margin-top: 10px;
+    }
+
+    /* ================= PAGE 2 ELEMENTS ================= */
+    .job-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .job-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 7px;
+    }
+
+    .job-role-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-dark);
+      letter-spacing: -0.2px;
+    }
+
+    .job-duration {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #38272b;
+      background: var(--box-bg);
+      padding: 2px 10px;
+      border-radius: 5px;
+      border: 1px solid var(--box-border);
+    }
+
+    .company-sub {
+      font-size: 14.2px;
+      color: var(--text-sub);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    /* EDUCATION & CERTIFICATION GRID */
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .info-card {
+      background: var(--box-bg);
+      border: 1px solid var(--box-border);
+      border-radius: 6px;
+      padding: 9px 13px;
+    }
+
+    .info-card-title {
+      font-size: 12.8px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--banner-text);
+      margin-bottom: 3px;
+    }
+
+    .info-card-main {
+      font-size: 13.8px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .info-card-sub {
+      font-size: 13.8px;
+      color: var(--text-sub);
+      margin-top: 2px;
+    }
+
+    .info-card-badge {
+      font-size: 12.2px;
+      color: #15803d;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* TOOLS MATRIX GRID */
+    .tools-matrix {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .tool-category-card {
+      background: var(--box-bg);
+      border: 1px solid var(--box-border);
+      border-radius: 6px;
+      padding: 9px 13px;
+    }
+
+    .tool-category-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--banner-text);
+      margin-bottom: 3px;
+    }
+
+    .tool-pills {
+      font-size: 13.6px;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    /* DECLARATION */
+    .declaration-row {
+      padding-top: 8px;
+      font-size: 11.8px;
+      color: var(--text-sub);
+      font-style: italic;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* PRINT RULES FOR PRECISE 2-PAGE PRINTING */
+    @media print {
+      html, body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      .action-bar {
+        display: none !important;
+      }
+
+      .resume-pages-container {
+        gap: 0 !important;
+      }
+
+      .page-sheet {
+        width: 100% !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        max-height: 297mm !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 10mm 14mm 10mm !important;
+        page-break-after: always !important;
+        page-break-inside: avoid !important;
+      }
+
+      .page-sheet:last-child {
+        page-break-after: auto !important;
+      }
+
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Print & Download Controller -->
+  <div class="action-bar">
+    <div class="action-info">
+      <span class="badge-tag">Digital Marketing & SEO Priority</span>
+      <span class="badge-pages">✓ 2-Page Executive Layout</span>
+      <span>Vishal D. Baraiya</span>
+    </div>
+    <button class="btn-print" onclick="window.print()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      Print / Save as PDF (2 Pages)
+    </button>
+  </div>
+
+  <!-- RESUME PAGES CONTAINER -->
+  <div class="resume-pages-container">
+
+    <!-- ==================== PAGE 1 OF 2 ==================== -->
+    <main class="page-sheet">
+      <div>
+
+        <!-- 1. HEADER BOX -->
+        <header class="header-box">
+          <h1 class="full-name">Vishal D. Baraiya</h1>
+          <div class="job-title">Digital Marketing Executive – Website Management</div>
+          <p class="summary-p">
+            Results-driven <strong>Digital Marketing Executive</strong> with 3+ years of professional experience scaling organic traffic, executing high-converting SEO strategies, and driving product brand visibility across <strong>Instagram, Facebook, and LinkedIn</strong>. Proven expertise in Search Engine Optimization (SEO), social media marketing campaigns, product lead generation funnels, and WordPress website management. Proficient in Google Search Console, Google Analytics (GA4), Canva visual design, and leveraging modern AI workflows for high-impact brand visibility and measurable business growth.
+          </p>
+        </header>
+
+        <!-- 2. CONTACT DETAILS BAR (WITH SOCIAL MEDIA) -->
+        <div class="contact-bar">
+          <span>Rajkot, Gujarat, India</span>
+          <span class="sep">|</span>
+          <a href="tel:+917096728816">+91 7096728816</a>
+          <span class="sep">|</span>
+          <a href="mailto:vbariya431@gmail.com">vbariya431@gmail.com</a>
+        </div>
+
+        <!-- 3. CORE PROFESSIONAL COMPETENCIES (SMARTLY MERGED FOR ZERO SPACE ISSUES) -->
+        <div class="section-banner">Core Professional Competencies</div>
+        <div class="skills-grid">
+
+          <!-- Competency 1 (TOP): SEO & Organic Traffic Growth -->
+          <div class="skill-block">
+            <div class="skill-category-title">Search Engine Optimization (SEO) & Web Traffic Growth</div>
+            <ul class="bullet-list">
+              <li><strong>On-Page & Keyword Strategy:</strong> In-depth keyword research, meta titles & descriptions, URL optimization, schema markup (JSON-LD), image SEO, and logical internal linking to rank primary commercial keywords.</li>
+              <li><strong>Technical SEO & Webmaster Audits:</strong> Google Search Console index coverage audits, XML sitemaps, robots.txt directives, canonicalization, 301 redirects, and crawl anomaly resolution.</li>
+            </ul>
+          </div>
+
+          <!-- Competency 2: Social Media Platforms & Product Marketing -->
+          <div class="skill-block">
+            <div class="skill-category-title">Social Media Marketing (Instagram, Facebook, LinkedIn) & Product Growth</div>
+            <ul class="bullet-list">
+              <li><strong>Multi-Platform Campaigns:</strong> Planning and executing organic campaigns, content scheduling, and community engagement across <strong>Instagram, Facebook, and LinkedIn</strong> to expand brand reach.</li>
+              <li><strong>Product Promotion & Inbound Funnels:</strong> Designing product promotional funnels, high-converting offer landing pages, and WhatsApp lead capture funnels to drive qualified sales inquiries.</li>
+            </ul>
+          </div>
+
+          <!-- Competency 3: Creative Visual Design & AI Workflows -->
+          <div class="skill-block">
+            <div class="skill-category-title">Visual Creative Design (Canva Pro) & AI Marketing Automation</div>
+            <ul class="bullet-list">
+              <li><strong>Marketing Assets & Carousels:</strong> Designing engaging promotional banners, social media product carousels, ad creatives, and infographics using Canva Pro aligned with brand guidelines.</li>
+              <li><strong>AI-Powered Productivity:</strong> Utilizing ChatGPT and Claude for rapid copywriting, social captions, SEO metadata generation, and competitor product research.</li>
+            </ul>
+          </div>
+
+          <!-- Competency 4: Website Management & Conversion Optimization -->
+          <div class="skill-block">
+            <div class="skill-category-title">Website Management & Conversion Rate Optimization (CRO)</div>
+            <ul class="bullet-list">
+              <li><strong>WordPress CMS & Landing Pages:</strong> Managing responsive WordPress sites, Elementor Pro product landing pages, mobile optimization, and Core Web Vitals speed acceleration.</li>
+              <li><strong>Lead Capture Setup:</strong> Optimizing landing page load times via caching & image compression, and configuring lead capture forms (WPForms) to maximize conversion rates.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- 4. KEY PROJECTS (SMARTLY MERGED FOR SPACE & IMPACT) -->
+        <div class="section-banner">Key Marketing & Web Projects Delivered</div>
+        <div class="projects-container">
+          <div class="project-card">
+            <div class="project-title">Social Media & Organic Traffic Growth (Instagram, Facebook, LinkedIn)</div>
+            <div class="project-desc">
+              Spearheaded multi-channel digital marketing and SEO updates for client products, resulting in a 35%+ increase in organic keyword rankings and higher follower engagement across <strong>Instagram, Facebook, and LinkedIn</strong>.
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-title">High-Converting Product Landing Pages & Lead Funnels</div>
+            <div class="project-desc">
+              Constructed dedicated paid and organic campaign landing pages with sticky CTA bars, optimized mobile forms, and trust badges, directly improving the inbound contact conversion rate by 28%.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Page 1 Footer -->
+      
+    </main>
+
+    <!-- ==================== PAGE 2 OF 2 ==================== -->
+    <main class="page-sheet">
+      <div>
+
+        <!-- 5. PROFESSIONAL WORK EXPERIENCE (SMARTLY MERGED BULLETS) -->
+        <div class="section-banner" style="margin-top: 0;">Professional Work Experience</div>
+
+        <div class="job-block">
+          <div class="job-header-row">
+            <div class="job-role-title">Digital Marketing Executive – Website Management</div>
+            <div class="job-duration">August 2023 – Present (Full-Time)</div>
+          </div>
+          <div class="company-sub">Digitize Info System | Rajkot, Gujarat</div>
+
+          <ul class="bullet-list">
+            <li>
+              <strong>Organic SEO & Search Engine Rankings:</strong> Spearheaded comprehensive on-page and technical SEO updates across client domains, achieving a 35%+ increase in organic impressions and top Google search rankings for primary industry keywords.
+            </li>
+            <li>
+              <strong>Multi-Platform Social Media (Instagram, Facebook, LinkedIn):</strong> Managed content scheduling, post publishing, and active audience engagement across <strong>Instagram, Facebook, and LinkedIn</strong>, generating consistent brand awareness and inbound product inquiries.
+            </li>
+            <li>
+              <strong>Product Digital Marketing & Funnels:</strong> Executed digital marketing initiatives for client products and services, creating promotional landing pages and optimizing conversion pathways for higher user acquisition.
+            </li>
+            <li>
+              <strong>Canva Visual Creatives & Ad Assets:</strong> Designed promotional banners, social media marketing creatives, and product carousels in Canva Pro, maintaining brand consistency and achieving higher click-through rates.
+            </li>
+            <li>
+              <strong>Search Console, GA4 & Performance Tracking:</strong> Monitored Google Search Console and GA4 daily; audited keyword impressions, resolved 404 crawl errors, and compiled weekly/monthly performance reports for management.
+            </li>
+            <li>
+              <strong>Website Operations & Landing Pages:</strong> Maintained and updated client WordPress websites and custom Elementor landing pages, ensuring high page loading speed, 100% uptime, and flawless mobile user experience.
+            </li>
+            <li>
+              <strong>AI Automation & Marketing Productivity:</strong> Leveraged advanced AI tools (ChatGPT, Claude) to accelerate content structuring, ad copy drafting, and competitor research, significantly reducing campaign turnaround times.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 6. EDUCATION & CERTIFICATION -->
+        <div class="section-banner">Education & Certification</div>
+        <div class="two-col-grid">
+          
+          <!-- Education Card -->
+          <div class="info-card">
+            <div class="info-card-title">Education</div>
+            <div class="info-card-main">B.E. in Information Technology</div>
+            <div class="info-card-sub">Gujarat Technological University (GTU) • 2022</div>
+            <div class="info-card-badge">Academic Grade: CGPA 8.80 / 10.0</div>
+          </div>
+
+          <!-- Certification Card -->
+          <div class="info-card">
+            <div class="info-card-title">Professional Certification</div>
+            <div class="info-card-main">Web Development Course</div>
+            <div class="info-card-sub">Vedansh Infoway Pvt. Ltd. (Completed 2022)</div>
+            <div style="font-size: 12px; color: var(--text-body); margin-top: 2px;">Full CMS setup, front-end design & web operations.</div>
+          </div>
+
+        </div>
+
+        <!-- 7. TECHNICAL TOOLKIT & LANGUAGES MATRIX (HIGHLIGHTING INSTA, FB, LINKEDIN) -->
+        <div class="section-banner">Technical Toolkit & Languages</div>
+        <div class="tools-matrix">
+          
+          <div class="tool-category-card">
+            <div class="tool-category-title">Social Media & Digital Marketing</div>
+            <div class="tool-pills"><strong>Instagram, Facebook, LinkedIn</strong>, WhatsApp Funnels, Google Business Profile (Local SEO), Product Lead Generation.</div>
+          </div>
+
+          <div class="tool-category-card">
+            <div class="tool-category-title">SEO, Webmaster & Analytics</div>
+            <div class="tool-pills">Google Search Console, Google Analytics (GA4), Yoast SEO, Rank Math, Schema Markup, GTmetrix.</div>
+          </div>
+
+          <div class="tool-category-card">
+            <div class="tool-category-title">Creative, CMS & AI Productivity</div>
+            <div class="tool-pills">Canva Pro, WordPress, Elementor Pro, ChatGPT, Claude, Prompt Engineering, MS Excel, Google Sheets.</div>
+          </div>
+
+          <div class="tool-category-card">
+            <div class="tool-category-title">Languages & Communication</div>
+            <div class="tool-pills">Gujarati (Native / Fluent), Hindi (Professional Working), English (Professional Working).</div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Page 2 Declaration & Footer -->
+      <div>
+        <div class="declaration-row">
+          <span>I hereby declare that the information provided above is authentic and complete to the best of my knowledge.</span>
+          <span style="font-weight: 800; font-style: normal; color: var(--text-dark); font-size: 13.5px;">Vishal D. Baraiya</span>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
